@@ -1218,7 +1218,7 @@ dependencies = [
 
 [[package]]
 name = "tachyonfx"
-version = "0.25.3"
+version = "0.25.4"
 dependencies = [
  "anpa",
  "ansi-to-tui",
